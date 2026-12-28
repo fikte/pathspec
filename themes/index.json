@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "schemaVersion": 1,
+      "id": "catppuccin-mocha",
+      "name": "Catppuccin Mocha",
+      "author": "fikte",
+      "appearance": "dark",
+      "background": "#1E1E2E",
+      "foreground": "#CDD6F4",
+      "cursor": "#F5E0DC",
+      "selection": "#45475A",
+      "surface": "#181825",
+      "accent": "#89B4FA",
+      "ansi": [
+        "#45475A",
+        "#F38BA8",
+        "#A6E3A1",
+        "#F9E2AF",
+        "#89B4FA",
+        "#F5C2E7",
+        "#94E2D5",
+        "#BAC2DE",
+        "#585B70",
+        "#F38BA8",
+        "#A6E3A1",
+        "#F9E2AF",
+        "#89B4FA",
+        "#F5C2E7",
+        "#94E2D5",
+        "#A6ADC8"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "author": "fikte",
+      "appearance": "dark",
+      "background": "#1A1B26",
+      "foreground": "#C0CAF5",
+      "cursor": "#C0CAF5",
+      "selection": "#33467C",
+      "surface": "#16161E",
+      "accent": "#7AA2F7",
+      "ansi": [
+        "#15161E",
+        "#F7768E",
+        "#9ECE6A",
+        "#E0AF68",
+        "#7AA2F7",
+        "#BB9AF7",
+        "#7DCFFF",
+        "#A9B1D6",
+        "#414868",
+        "#F7768E",
+        "#9ECE6A",
+        "#E0AF68",
+        "#7AA2F7",
+        "#BB9AF7",
+        "#7DCFFF",
+        "#C0CAF5"
+      ]
+    }
+  ]
+}

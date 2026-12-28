@@ -1,0 +1,45 @@
+name: Validate & Index Terminal Themes
+
+on:
+  pull_request:
+    paths:
+      - "themes/**"
+      - "scripts/validate_and_index.py"
+      - ".github/workflows/validate-themes.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "themes/**"
+      - "scripts/validate_and_index.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate all theme JSON files
+        run: python3 scripts/validate_and_index.py --validate-only
+
+      - name: Build themes/index.json and commit on main
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          python3 scripts/validate_and_index.py --build-index
+          if [ -n "$(git status --porcelain themes/index.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add themes/index.json
+            git commit -m "Update themes/index.json [skip ci]"
+            git push
+          fi
