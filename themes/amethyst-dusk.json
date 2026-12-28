@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "amethyst-dusk",
+  "name": "Amethyst Dusk",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#1A1026",
+  "foreground": "#F3E8FF",
+  "cursor": "#C084FC",
+  "selection": "#3B1E5E",
+  "surface": "#241636",
+  "accent": "#A855F7",
+  "ansi": [
+    "#2A1940", "#F472B6", "#4ADE80", "#FBBF24",
+    "#818CF8", "#C084FC", "#22D3EE", "#F3E8FF",
+    "#5B3E80", "#F9A8D4", "#86EFAC", "#FDE047",
+    "#A5B4FC", "#D8B4FE", "#67E8F9", "#FFFFFF"
+  ]
+}
