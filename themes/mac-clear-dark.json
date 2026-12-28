@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-clear-dark",
+  "name": "Mac Clear Dark",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#1C1C1E",
+  "foreground": "#F2F2F7",
+  "cursor": "#AEAEB2",
+  "selection": "#3A3A3C",
+  "surface": "#2C2C2E",
+  "accent": "#0A84FF"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-homebrew",
+  "name": "Mac Homebrew",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#000000",
+  "foreground": "#00FF00",
+  "cursor": "#37FE26",
+  "selection": "#094009",
+  "surface": "#0C140C",
+  "accent": "#00FF00",
+  "ansi": [
+    "#000000", "#990000", "#00A600", "#999900",
+    "#0000B2", "#B200B2", "#00A6B2", "#BFBFBF",
+    "#666666", "#E50000", "#00D900", "#E5E500",
+    "#0000FF", "#E500E5", "#00E5E5", "#E5E5E5"
+  ]
+}

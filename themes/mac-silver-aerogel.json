@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-silver-aerogel",
+  "name": "Mac Silver Aerogel",
+  "author": "fikte",
+  "appearance": "light",
+  "background": "#C5C8CE",
+  "foreground": "#1A1D24",
+  "cursor": "#555B66",
+  "selection": "#9CA3AF",
+  "surface": "#B7BBC2",
+  "accent": "#1D4ED8",
+  "ansi": [
+    "#000000", "#990000", "#007A00", "#8A6D00",
+    "#0000B2", "#8F008F", "#007A85", "#4B5563",
+    "#555555", "#CC0000", "#00A600", "#B58900",
+    "#1D4ED8", "#B200B2", "#0099A8", "#111827"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-ocean",
+  "name": "Mac Ocean",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#2B54B8",
+  "foreground": "#FFFFFF",
+  "cursor": "#7F7F7F",
+  "selection": "#1B3B8A",
+  "surface": "#2246A0",
+  "accent": "#4ADE80",
+  "ansi": [
+    "#000000", "#990000", "#4ADE80", "#FACC15",
+    "#60A5FA", "#E879F9", "#22D3EE", "#E5E7EB",
+    "#666666", "#F87171", "#86EFAC", "#FDE047",
+    "#93C5FD", "#F0ABFC", "#67E8F9", "#FFFFFF"
+  ]
+}
