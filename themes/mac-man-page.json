@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-man-page",
+  "name": "Mac Man Page",
+  "author": "fikte",
+  "appearance": "light",
+  "background": "#FEF49C",
+  "foreground": "#000000",
+  "cursor": "#7F7F7F",
+  "selection": "#BFB875",
+  "surface": "#F2E68A",
+  "accent": "#8A6D00",
+  "ansi": [
+    "#000000", "#CC0000", "#00A600", "#999900",
+    "#0000B2", "#B200B2", "#00A6B2", "#BFBFBF",
+    "#666666", "#E50000", "#00D900", "#E5E500",
+    "#0000FF", "#E500E5", "#00E5E5", "#E5E5E5"
+  ]
+}

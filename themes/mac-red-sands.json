@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-red-sands",
+  "name": "Mac Red Sands",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#7A251E",
+  "foreground": "#F0E2C8",
+  "cursor": "#FFFFFF",
+  "selection": "#541A15",
+  "surface": "#611D17",
+  "accent": "#FBBF24",
+  "ansi": [
+    "#000000", "#FF3F00", "#00BB00", "#E7B000",
+    "#0072FF", "#BB00BB", "#00BBBB", "#BBBBBB",
+    "#555555", "#BB0000", "#00BB00", "#E7B000",
+    "#0072AE", "#FF55FF", "#55FFFF", "#FFFFFF"
+  ]
+}

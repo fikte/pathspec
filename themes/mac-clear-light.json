@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-clear-light",
+  "name": "Mac Clear Light",
+  "author": "fikte",
+  "appearance": "light",
+  "background": "#F5F5F7",
+  "foreground": "#1C1C1E",
+  "cursor": "#636366",
+  "selection": "#C7DDFC",
+  "surface": "#E5E5EA",
+  "accent": "#007AFF"
+}

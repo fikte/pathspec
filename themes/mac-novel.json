@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-novel",
+  "name": "Mac Novel",
+  "author": "fikte",
+  "appearance": "light",
+  "background": "#DFDBC3",
+  "foreground": "#3B2322",
+  "cursor": "#73635A",
+  "selection": "#A4A390",
+  "surface": "#D2CEB6",
+  "accent": "#8C4A27",
+  "ansi": [
+    "#000000", "#CC0000", "#009600", "#D06B00",
+    "#0000CC", "#CC00CC", "#0087CC", "#CCCCCC",
+    "#808080", "#CC0000", "#009600", "#D06B00",
+    "#0000CC", "#CC00CC", "#0087CC", "#FFFFFF"
+  ]
+}

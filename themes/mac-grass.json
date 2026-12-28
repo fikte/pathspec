@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-grass",
+  "name": "Mac Grass",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#13773D",
+  "foreground": "#FFF0A5",
+  "cursor": "#8C2800",
+  "selection": "#B64926",
+  "surface": "#0E5C2F",
+  "accent": "#FFB03B",
+  "ansi": [
+    "#000000", "#BB0000", "#00BB00", "#E7B000",
+    "#0000A3", "#950062", "#00BBBB", "#BBBBBB",
+    "#555555", "#BB0000", "#00BB00", "#E7B000",
+    "#0000BB", "#FF55FF", "#55FFFF", "#FFFFFF"
+  ]
+}
