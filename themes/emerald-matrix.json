@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "emerald-matrix",
+  "name": "Emerald Matrix",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#0B1A14",
+  "foreground": "#D9F5E6",
+  "cursor": "#22C55E",
+  "selection": "#184230",
+  "surface": "#10241C",
+  "accent": "#22C55E",
+  "ansi": [
+    "#122B21", "#F87171", "#22C55E", "#FBBF24",
+    "#38BDF8", "#C084FC", "#2DD4BF", "#D9F5E6",
+    "#3B6E57", "#FCA5A5", "#4ADE80", "#FDE047",
+    "#7DD3FC", "#D8B4FE", "#5EEAD4", "#FFFFFF"
+  ]
+}
