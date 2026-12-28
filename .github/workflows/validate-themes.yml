@@ -6,6 +6,7 @@ on:
       - "themes/**"
       - "scripts/**"
       - ".github/workflows/**"
+      - "README.md"
   workflow_dispatch:
 
 permissions:
