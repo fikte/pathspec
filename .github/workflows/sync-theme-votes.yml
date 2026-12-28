@@ -38,6 +38,7 @@ jobs:
       - name: Publish themes/index.json to catalog branch
         run: |
           cp themes/index.json /tmp/index.json
+          git checkout -- themes/index.json
           git fetch origin catalog || true
           if git show-ref --verify --quiet refs/remotes/origin/catalog; then
             git checkout -B catalog origin/catalog
