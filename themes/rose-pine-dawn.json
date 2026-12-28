@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "rose-pine-dawn",
+  "name": "Rosé Pine Dawn",
+  "author": "fikte",
+  "appearance": "light",
+  "background": "#FAF4ED",
+  "foreground": "#575279",
+  "cursor": "#D7827E",
+  "selection": "#DFDAD9",
+  "surface": "#F2E9E1",
+  "accent": "#907AA9",
+  "ansi": [
+    "#575279", "#B4637A", "#286983", "#EA9D34",
+    "#56949F", "#907AA9", "#D7827E", "#797593",
+    "#6E6A86", "#B4637A", "#286983", "#EA9D34",
+    "#56949F", "#907AA9", "#D7827E", "#575279"
+  ]
+}

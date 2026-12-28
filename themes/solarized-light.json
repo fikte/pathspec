@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "solarized-light",
+  "name": "Solarized Light",
+  "author": "fikte",
+  "appearance": "light",
+  "background": "#FDF6E3",
+  "foreground": "#3B4D54",
+  "cursor": "#2AA198",
+  "selection": "#EEE8D5",
+  "surface": "#F5EFDC",
+  "accent": "#2AA198",
+  "ansi": [
+    "#073642", "#DC322F", "#859900", "#B58900",
+    "#268BD2", "#D33682", "#2AA198", "#586E75",
+    "#002B36", "#CB4B16", "#586E75", "#657B83",
+    "#839496", "#6C71C4", "#93A1A1", "#3B4D54"
+  ]
+}

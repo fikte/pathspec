@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "crimson-forge",
+  "name": "Crimson Forge",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#1A0E12",
+  "foreground": "#F7E4E8",
+  "cursor": "#FB7185",
+  "selection": "#4C1D2A",
+  "surface": "#241218",
+  "accent": "#F43F5E",
+  "ansi": [
+    "#2A141B", "#F43F5E", "#4ADE80", "#FBBF24",
+    "#60A5FA", "#E879F9", "#2DD4BF", "#F7E4E8",
+    "#6B3A47", "#FB7185", "#86EFAC", "#FDE047",
+    "#93C5FD", "#F0ABFC", "#5EEAD4", "#FFFFFF"
+  ]
+}

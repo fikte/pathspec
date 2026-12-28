@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cobalt-night",
+  "name": "Cobalt Night",
+  "author": "fikte",
+  "appearance": "dark",
+  "background": "#0D1B2A",
+  "foreground": "#E2EDF8",
+  "cursor": "#38BDF8",
+  "selection": "#1E3A5F",
+  "surface": "#13263B",
+  "accent": "#38BDF8",
+  "ansi": [
+    "#1B263B", "#F87171", "#4ADE80", "#FACC15",
+    "#38BDF8", "#C084FC", "#22D3EE", "#E2EDF8",
+    "#415A77", "#FCA5A5", "#86EFAC", "#FDE047",
+    "#7DD3FC", "#D8B4FE", "#67E8F9", "#FFFFFF"
+  ]
+}
